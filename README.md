@@ -1,5 +1,7 @@
 # MuseStandardLauncher
 
+[中文说明](README.zh-CN.md)
+
 Fix for: **Muse for Windows loses Computer Use / file access when Windows runs under the built-in Administrator account.**
 
 ## The problem
