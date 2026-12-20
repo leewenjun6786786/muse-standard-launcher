@@ -51,3 +51,7 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /target:winexe /
 ## License
 
 MIT
+
+---
+
+*Independent community project. Not affiliated with, endorsed by, or supported by Meta. "Muse" is a product of Meta; this launcher only adjusts the privilege level at which the official app is started.*
